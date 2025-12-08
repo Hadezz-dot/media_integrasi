@@ -322,26 +322,7 @@
             </p>
         </div>
 
-        <!-- Category Filter -->
-        <div class="portfolio-filter mb-5">
-            <div class="filter-nav">
-                <button class="filter-btn active" data-filter="all">
-                    <i class="fas fa-layer-group me-2"></i> Semua
-                </button>
-                <button class="filter-btn" data-filter="branding">
-                    <i class="fas fa-palette me-2"></i> Branding
-                </button>
-                <button class="filter-btn" data-filter="web">
-                    <i class="fas fa-laptop-code me-2"></i> Web Design
-                </button>
-                <button class="filter-btn" data-filter="digital">
-                    <i class="fas fa-bullhorn me-2"></i> Digital
-                </button>
-                <button class="filter-btn" data-filter="print">
-                    <i class="fas fa-print me-2"></i> Print
-                </button>
-            </div>
-        </div>
+        
 
         <!-- Portfolio Grid -->
         <div class="portfolio-grid">
@@ -370,7 +351,7 @@
             <div class="portfolio-item" data-category="web">
                 <div class="portfolio-card">
                     <div class="portfolio-image">
-                        <img src="images/cpw.png" alt="Corporate Website" loading="lazy">
+                        <img src="images/landingpage.png" alt="Corporate Website" loading="lazy">
                         <div class="portfolio-overlay">
                             <span class="portfolio-category">Web Design</span>
                             <h3 class="portfolio-title">Corporate Website</h3>
@@ -388,14 +369,14 @@
             </div>
 
             <!-- Item 3 - Digital -->
-            <div class="portfolio-item" data-category="digital">
+            <div class="portfolio-item" data-category="branding">
                 <div class="portfolio-card">
                     <div class="portfolio-image">
                         <img src="images/mockup.png" alt="Social Media Campaign" loading="lazy">
                         <div class="portfolio-overlay">
-                            <span class="portfolio-category">Digital Marketing</span>
-                            <h3 class="portfolio-title">Social Media Campaign</h3>
-                            <p class="portfolio-desc">Kampanye media sosial untuk brand fashion</p>
+                            <span class="portfolio-category">branding</span>
+                            <h3 class="portfolio-title">Brand Mockup Series</h3>
+                            <p class="portfolio-desc">Presentasi desain logo pada mockup premium.</p>
                             <a href="#" class="portfolio-link" aria-label="View Social Media Campaign project">
                                 <i class="fas fa-arrow-right"></i>
                             </a>
@@ -454,18 +435,18 @@
             <div class="portfolio-item" data-category="web">
                 <div class="portfolio-card">
                     <div class="portfolio-image">
-                        <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Mobile App Design" loading="lazy">
+                        <img src="images/uiux.png" alt="Mobile App Design" loading="lazy">
                         <div class="portfolio-overlay">
                             <span class="portfolio-category">UI/UX Design</span>
-                            <h3 class="portfolio-title">Mobile App UI</h3>
-                            <p class="portfolio-desc">Desain interface aplikasi mobile banking</p>
+                            <h3 class="portfolio-title">Mobile UI</h3>
+                            <p class="portfolio-desc">Desain interface aplikasi mobile</p>
                             <a href="#" class="portfolio-link" aria-label="View Mobile App UI project">
                                 <i class="fas fa-arrow-right"></i>
                             </a>
                         </div>
                     </div>
                     <div class="portfolio-info">
-                        <h4>Mobile App UI</h4>
+                        <h4>Mobile UI</h4>
                         <span>UI/UX Design</span>
                     </div>
                 </div>
@@ -647,7 +628,7 @@
                                     <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                 </div>
                             </div>
-                            <h4 class="h5 fw-bold mb-1">Haidar</h4>
+                            <h4 class="h5 fw-bold mb-1">Haidar Maulana Yazid</h4>
                             <p class="text-white-60 mb-2">Programmer</p>
                             
                         </div>
@@ -662,7 +643,7 @@
                                     <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                                 </div>
                             </div>
-                            <h4 class="h5 fw-bold mb-1">Juniar Intan Vasellya</h4>
+                            <h4 class="h5 fw-bold mb-1">Dina Lailatul Rahmah</h4>
                             <p class="text-white-60 mb-2">Customer service</p>
                             
                         </div>
@@ -912,6 +893,10 @@
         <i class="fab fa-whatsapp fa-2x"></i>
     </a>
 
+    <a href="https://www.instagram.com/mediaintegrasi" target="_blank" class="float-instagram" aria-label="Kunjungi Instagram kami">
+    <i class="fab fa-instagram fa-2x"></i>
+</a>
+
     <!-- Back to Top Button -->
     <a href="#home" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
         <i class="fas fa-chevron-up"></i>
@@ -1124,24 +1109,24 @@ document.getElementById('load-more-portfolio')?.addEventListener('click', functi
     const newItems = [
         {
             category: 'digital',
-            image: 'https://images.unsplash.com/photo-1611605698335-8b1569818b8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
-            title: 'Digital Campaign',
+            image: 'images/feed.png',
+            title: 'Kelola Sosmed',
             categoryText: 'Digital Marketing',
-            description: 'Kampanye digital untuk produk kecantikan'
+            description: 'Manajemen konten kreatif dan estetika feed sosmed untuk brand.'
         },
         {
             category: 'web',
-            image: 'images/landingpage.png',
+            image: 'images/cpw.png',
             title: 'Landing Page',
             categoryText: 'Web Design',
             description: 'Landing page optimasi konversi tinggi'
         },
         {
-            category: 'branding',
-            image: 'https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
-            title: 'Company Rebrand',
-            categoryText: 'Brand Identity',
-            description: 'Rebranding perusahaan teknologi'
+        category: 'digital',
+        image: 'images/feed2.png',
+        title: 'Social Media Campaign',
+        categoryText: 'kampanye medsos',
+        description: 'Kampanye media sosial untuk brand fashion'
         }
     ];
 
@@ -1192,60 +1177,7 @@ portfolioItems.forEach(item => {
 });
 
         // Load more gallery items
-        document.getElementById('load-more')?.addEventListener('click', function() {
-            const galleryGrid = document.getElementById('gallery-grid');
-            const newItems = [
-                {
-                    category: 'digital',
-                    
-                    img: 'https://images.unsplash.com/photo-1611605698335-8b1569818b8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
-                },
-                {
-                    category: 'print',
-                    title: 'Packaging Design',
-                    desc: 'Desain kemasan untuk produk makanan',
-                    img: 'images/packaging.png'
-                },
-                {
-                    category: 'web',
-                    title: 'Landing Page',
-                    desc: 'Landing page untuk produk digital',
-                    img: 'images/landingpage.png'
-                }
-            ];
-
-            newItems.forEach(item => {
-                const col = document.createElement('div');
-                col.className = 'col-lg-4 col-md-6';
-                col.setAttribute('data-category', item.category);
-                
-                col.innerHTML = `
-                    <div class="gallery-item">
-                        <div class="ratio ratio-4x3">
-                            <img src="${item.img}" alt="${item.title}" loading="lazy">
-                        </div>
-                        <div class="gallery-overlay">
-                            <h4 class="h5 fw-bold mb-2">${item.title}</h4>
-                            <p class="text-white-80">${item.desc}</p>
-                        </div>
-                    </div>
-                `;
-                
-                galleryGrid.appendChild(col);
-                col.style.opacity = '0';
-                col.style.transform = 'translateY(20px)';
-                
-                setTimeout(() => {
-                    col.style.opacity = '1';
-                    col.style.transform = 'translateY(0)';
-                }, 100);
-            });
-
-            this.textContent = 'Tidak Ada Lagi Karya';
-            this.disabled = true;
-        });
-
-        // Contact form submission
+              // Contact form submission
         document.getElementById('contactForm')?.addEventListener('submit', function(e) {
             e.preventDefault();
             
