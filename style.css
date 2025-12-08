@@ -1954,10 +1954,7 @@ section {
         padding: 30px 20px;
     }
     
-    /* Nonaktifkan video pada mobile untuk performa */
-    .video-background {
-        display: none;
-    }
+    
     
     /* Fallback untuk mobile */
     .hero-section {
@@ -2057,3 +2054,4 @@ section {
         padding: 50px 0 !important;
     }
 }
+
