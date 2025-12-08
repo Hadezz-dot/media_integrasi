@@ -1256,10 +1256,12 @@ section {
     }
     
     .portfolio-overlay {
-        padding: 20px;
-        opacity: 1;
+        padding: 15px;
+        opacity: 1; /* Teks muncul permanen di mobile */
         transform: translateY(0);
-        background: rgba(0, 0, 0, 0.7);
+        /* Gradient lebih gelap di bawah agar teks terbaca tapi gambar tetap terlihat */
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
+        justify-content: flex-end;
     }
     
     .portfolio-card:hover {
@@ -1674,6 +1676,37 @@ section {
     margin-top: 60px;
     padding-top: 30px;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =================================
+   Instagram Floating Button
+   ================================= */
+.float-instagram {
+    position: fixed;
+    bottom: 110px; /* Di atas tombol WhatsApp */
+    right: 30px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    box-shadow: 0 10px 30px rgba(220, 39, 67, 0.4);
+    transition: all 0.4s ease;
+}
+
+.float-instagram:hover {
+    transform: scale(1.1) rotate(-10deg);
+    box-shadow: 0 15px 40px rgba(220, 39, 67, 0.6);
+    color: white;
+}
+
+/* Sesuaikan Back to Top agar tidak bertabrakan */
+.back-to-top {
+    bottom: 190px !important; 
 }
 
 /* =================================
